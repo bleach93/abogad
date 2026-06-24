@@ -621,7 +621,7 @@ a {
     margin-top: 80px;
     padding: 80px 0 0;
     overflow: hidden;
-    &::before:not(a) {
+    &::before {
         content: "";
         position: absolute;
         top: 0;
