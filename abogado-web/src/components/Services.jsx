@@ -1,10 +1,12 @@
 import "../App.css";
-import { FaBalanceScale } from "react-icons/fa";
+import {
+  FaBalanceScale,
+  FaBriefcase,
+  FaBuilding,
+  FaFileAlt,
+  FaGavel,
+} from "react-icons/fa";
 import { BsPeopleFill } from "react-icons/bs";
-import { FaBriefcase } from "react-icons/fa";
-import { FaBuilding } from "react-icons/fa";
-import { FaFileAlt } from "react-icons/fa";
-import { FaGavel } from "react-icons/fa";
 
 const services = [
   {
